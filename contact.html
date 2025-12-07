@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nostra | Contact</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="nav">
+    <div class="container_nav">
+      <a href="index.html" class="brand">
+        <img src="./images/logo.png" alt="logo" class="logo">
+        <span>Nostra</span> <span class="gold">.</span>
+      </a>
+
+      <nav class="nav_links">
+        <a href="index.html">Home</a>
+        <a href="collections.html">Collections</a>
+        <a href="index.html#featured_section">Featured</a>
+        <a href="contact.html">Contact</a>
+        <a href="supplier.html" class="highlight">Become a Supplier</a>
+      </nav>
+
+      <div class="nav__action">
+        <button id="searchToggle" class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <main>
+    <section class="contact_section">
+      <div class="contact_container">
+        <h2>Contact Nostra</h2>
+        <form class="contact_form" action="#" method="POST">
+          <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+          </div>
+
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div>
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Reason for contacting" required>
+          </div>
+
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer_container">
+      <div class="footer_section">
+        <h3>Nostra</h3>
+        <p>Your trusted destination for luxury fashion, curated with style and elegance.</p>
+      </div>
+
+      <div class="footer_section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Offers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer_section">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer_section">
+        <h4>Follow Us</h4>
+        <div class="social_icons">
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-youtube"></i>
+        </div>
+      </div>
+    </div>
+
+    <p class="copyright">&copy; Nostra. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

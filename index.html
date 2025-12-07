@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- style.css -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>Nostra |The E-Commerce platform</title>
+</head>
+<body>
+    <!-- Header tag 
+        logo (index.html, collections.html, contact.html)-->
+    <header class="nav">
+        <div class="container_nav">
+            <a href="index.html" class="brand">
+                <img src="./images/logo.png" alt="logo" class="logo">
+                    <span>Nostra</span> <span class="gold">.</span></a>
+
+            <!-- navigation -->
+            <nav class="nav_links">
+                <a href="index.html">Home</a>
+                <a href="collections.html">Collections</a>
+                <a href="index.html#featured_section">Featured</a>
+                <a href="contact.html">Contact</a>
+                <a href="supplier.html" class="highlight">Become a Supplier</a>
+
+            </nav>
+
+            <!-- Nav Buttons -->
+            <div class="nav__action">
+
+    <div class="search-wrapper">
+        <button id="searchToggle" class="icon-btn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <input type="text" id="searchBar" placeholder="Search products here" class="search-input">
+    </div>
+
+    <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+
+</div>
+
+    </header>
+
+    <!-- Section -1 -->
+    <section class="section_one">
+        <div class="section_one__container">
+            <div class="section_one__text">
+                <h1 class="title">Curated Luxury, Defined by elegance</h1>
+                <p class="para">Be spoke items ethically sourced, redefined for those who value detail and rarity.</p>
+            </div>
+
+            <!-- actions -->
+            <div class="actions">
+                <a href="collections.html" class="btn-explore">Explore Now</a>
+                <a href="index.html#featured_section" class="btn-featured">Featured</a>
+            </div>
+        </div>
+
+        
+        <!-- Adding images for slides -->
+        <div class="image_one">
+            <img src="./images/section_one_image_one.png" alt="image_one">
+        </div>
+    </section>
+
+<!-- featured -->
+ <div class="featured_section">
+  <h2>Featured Products</h2>
+
+    <div class="featured_grid">
+
+  <!-- 1 -->
+  <div class="new_item" data-name="Nike Air Max" data-desc="Lightweight sneaker designed for comfort." data-date="Arrived: Dec 2025">
+    <img src="./images/nike_airmax_sho.jfif" alt="Nike Air Max">
+    <p class="new_title">Nike Air Max</p>
+    <div class="hover_popup">
+      <h3>Nike Air Max</h3>
+      <p>Lightweight sneaker designed for comfort.</p>
+      <p class="date">Arrived: Dec 2025</p>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="new_item" data-name="Adidas Rush" data-desc="Breathable sports shoes with premium grip." data-date="Arrived: Nov 2025">
+    <img src="./images/adidas_ultraboost.jfif" alt="Adidas Ultraboost">
+    <p class="new_title">Adidas UltraBOOST</p>
+    <div class="hover_popup">
+      <h3>Adidas UltraBOOST</h3>
+      <p>Breathable sports shoes with premium grip.</p>
+      <p class="date">Arrived: Nov 2025</p>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="new_item">
+    <img src="./images/oneplus_nord_watch.jfif" alt="OnePlus Nord Watch">
+    <p class="new_title">OnePlus Nord Watch</p>
+    <div class="hover_popup">
+      <h3>OnePlus Nord Watch</h3>
+      <p>Smart fitness watch with AMOLED display and long battery life.</p>
+      <p class="date">Arrived: Dec 2025</p>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="new_item">
+    <img src="./images/apple_series_seven.jfif" alt="Apple Series 7">
+    <p class="new_title">Apple Series 7 Watch</p>
+    <div class="hover_popup">
+      <h3>Apple Series 7</h3>
+      <p>Premium smartwatch with advanced health tracking.</p>
+      <p class="date">Arrived: Dec 2025</p>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="new_item">
+    <img src="./images/boat_rockerz.jfif" alt="Boat Rockerz">
+    <p class="new_title">Boat Rockerz</p>
+    <div class="hover_popup">
+      <h3>Boat Rockerz</h3>
+      <p>Deep bass wireless audio with long battery life.</p>
+      <p class="date">Arrived: Dec 2025</p>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="new_item">
+    <img src="./images/pTron_bassbuds_new.jfif" alt="pTron Bassbuds">
+    <p class="new_title">pTron Bassbuds</p>
+    <div class="hover_popup">
+      <h3>pTron Bassbuds</h3>
+      <p>Powerful audio clarity with lightweight design.</p>
+      <p class="date">Arrived: Dec 2025</p>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="new_item">
+    <img src="./images/samsung_dryer.jfif" alt="Samsung Dryer">
+    <p class="new_title">Samsung Hair Dryer</p>
+    <div class="hover_popup">
+      <h3>Samsung Hair Dryer</h3>
+      <p>Fast drying with silent motor.</p>
+      <p class="date">Arrived: Dec 2025</p>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="new_item">
+    <img src="./images/philips_dryer.jfif" alt="Philips Dryer">
+    <p class="new_title">Philips Hair Dryer</p>
+    <div class="hover_popup">
+      <h3>Philips Hair Dryer</h3>
+      <p>Salon-grade styling with cool-shot mode.</p>
+      <p class="date">Arrived: Dec 2025</p>
+    </div>
+  </div>
+</div>
+</div>
+
+
+
+
+    <!-- footer -->
+    
+    <footer class="footer">
+    <div class="footer_container">
+
+        <div class="footer_section">
+            <h3>Nostra</h3>
+            <p>Your trusted destination for luxury fashion, curated with style and elegance.</p>
+        </div>
+
+        <div class="footer_section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="collections.html">Collections</a></li>
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Offers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer_section">
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+        </div>
+
+        <div class="footer_section">
+            <h4>Follow Us</h4>
+            <div class="social_icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="copyright">&copy; Nostra. All Rights Reserved.</p>
+</footer>
+
+
+
+<!-- script js -->
+<script src="script.js"></script>
+</body>
+</html>

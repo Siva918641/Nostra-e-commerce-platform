@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Become a Supplier | Nostra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="nav">
+  <div class="container_nav">
+    <a href="index.html" class="brand">
+      <img src="./images/logo.png" alt="logo" class="logo">
+      <span>Nostra</span> <span class="gold">.</span>
+    </a>
+    <nav class="nav_links">
+      <a href="index.html">Home</a>
+      <a href="collections.html">Collections</a>
+      <a href="contact.html">Contact</a>
+      <a href="supplier.html" class="highlight">Become a Supplier</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Supplier Form Section -->
+<section class="supplier_section">
+  <h2>Become a Supplier</h2>
+  <form class="supplier_form">
+
+    <!-- Account Creation -->
+    <fieldset>
+      <legend>Account Creation</legend>
+      <label for="fullName">Full Name*</label>
+      <input type="text" id="fullName" name="fullName" required>
+
+      <label for="email">Email Address*</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number *</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="password">Password *</label>
+      <input type="password" id="password" name="password" required>
+
+
+    </fieldset>
+
+    <!-- Company Information -->
+    <fieldset>
+      <legend>Company Information</legend>
+      <label for="companyName">Legal Business Name *</label>
+      <input type="text" id="companyName" name="companyName" required>
+
+      <label for="businessType">Business Type *</label>
+      <select id="businessType" name="businessType" required>
+        <option value="">Select Type</option>
+        <option value="sole">Sole Proprietorship</option>
+        <option value="partnership">Partnership</option>
+        <option value="private">Private Limited Company</option>
+      </select>
+
+      <label for="yearEst">Year of Establishment *</label>
+      <input type="number" id="yearEst" name="yearEst" required>
+
+      <label for="officeAddress">Registered Office Address *</label>
+      <textarea id="officeAddress" name="officeAddress" required></textarea>
+
+      <label for="shippingAddress">Shipping/Pickup Address</label>
+      <textarea id="shippingAddress" name="shippingAddress"></textarea>
+
+      <label for="website">Website (optional)</label>
+      <input type="url" id="website" name="website">
+
+      <label for="businessDesc">Business Description *</label>
+      <textarea id="businessDesc" name="businessDesc" required></textarea>
+    </fieldset>
+
+    <!-- Contact Person Details -->
+    <fieldset>
+      <legend>Contact Person Details</legend>
+      <label for="primaryContact">Primary Contact Name *</label>
+      <input type="text" id="primaryContact" name="primaryContact" required>
+
+      <label for="primaryEmail">Primary Contact Email *</label>
+      <input type="email" id="primaryEmail" name="primaryEmail" required>
+
+      <label for="primaryPhone">Primary Contact Phone *</label>
+      <input type="tel" id="primaryPhone" name="primaryPhone" required>
+
+      <label for="accountsContact">Accounts Receivable Contact</label>
+      <input type="text" id="accountsContact" name="accountsContact">
+
+      <label for="logisticsContact">Logistics/Order Fulfillment Contact</label>
+      <input type="text" id="logisticsContact" name="logisticsContact">
+    </fieldset>
+
+    <!-- Product / Service Details -->
+    <fieldset>
+      <legend>Products / Services & Logistics</legend>
+      <label for="products">Product Catalog / Services Offered *</label>
+      <textarea id="products" name="products" required></textarea>
+
+      <label for="shippingMethod">Shipping Method Preference *</label>
+      <select id="shippingMethod" name="shippingMethod" required>
+        <option value="">Select Preference</option>
+        <option value="self">Self-Ship</option>
+        <option value="platform">Platform Logistics</option>
+      </select>
+
+      <label for="originAddress">Origin / Pickup Address</label>
+      <textarea id="originAddress" name="originAddress"></textarea>
+    </fieldset>
+
+    <!-- Declaration and Signature -->
+    <fieldset>
+      <legend>Declaration & Signature</legend>
+      <p>I declare that all information provided is true and correct.</p>
+      <label for="signName">Name *</label>
+      <input type="text" id="signName" name="signName" required>
+
+      <label for="signDesignation">Designation *</label>
+      <input type="text" id="signDesignation" name="signDesignation" required>
+
+      <label for="signature">Digital / Scanned Signature</label>
+      <input type="file" id="signature" name="signature" accept="image/*">
+    </fieldset>
+
+    <button type="submit">Submit Application</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer_container">
+    <div class="footer_section">
+      <h3>Nostra</h3>
+      <p>Your trusted destination for luxury fashion, curated with style and elegance.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
